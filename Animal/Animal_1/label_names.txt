@@ -1,0 +1,16 @@
+_background_
+bear
+cat
+chicken
+crab
+crocodie
+dog
+duck
+elephant
+fox
+hippo
+larma
+lion
+monkey
+pig
+wolf

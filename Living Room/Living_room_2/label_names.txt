@@ -1,0 +1,6 @@
+_background_
+aquarium
+chair
+picture
+sofa
+table

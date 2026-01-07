@@ -1,0 +1,8 @@
+_background_
+desk
+lamp
+picture
+sofa
+table
+tv
+window

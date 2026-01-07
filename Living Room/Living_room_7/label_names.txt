@@ -1,0 +1,10 @@
+_background_
+chair
+chandelier
+lamp
+picture
+sofa
+table
+tree
+tv
+window

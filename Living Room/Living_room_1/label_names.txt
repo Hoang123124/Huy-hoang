@@ -1,0 +1,9 @@
+_background_
+chair
+lamp
+picture
+pillow
+sofa
+table
+tv
+window

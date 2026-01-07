@@ -1,0 +1,9 @@
+_background_
+book shelf
+chair
+desk
+lamp
+table
+tree
+tv
+wardrobe
